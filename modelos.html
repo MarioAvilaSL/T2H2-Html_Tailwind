@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-commerce - Modelos</title>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+  <!-- Encabezado -->
+  <header class="bg-black text-white flex items-center justify-between px-6 py-4">
+    <h1 class="flex items-center text-2xl font-bold">
+      <img src="img/logo.png" alt="Logo Mi Tienda" class="w-12 mr-3">
+      Mi Tienda Online
+    </h1>
+    
+    <!--Menú de navegación -->
+    <nav>
+      <ul class="flex space-x-6 font-medium">
+        <li><a href="index.html" class="hover:text-red-500">Inicio</a></li>
+        <li><a href="modelos.html" class="hover:text-red-500">Modelos</a></li>
+        <li><a href="promociones.html" class="hover:text-yellow-400 font-semibold">Promociones</a></li>
+        <li><a href="servicios.html" class="hover:text-yellow-400 font-semibold">Servicios / Taller</a></li>
+        <li><a href="testimonios.html" class="hover:text-yellow-400 font-semibold">Testimonios</a></li>
+        <li><a href="blog.html" class="hover:text-yellow-400 font-semibold">Blog / Noticias</a></li>
+        <li><a href="acerca.html" class="hover:text-red-500">Acerca de</a></li>
+        <li><a href="contactenos.html" class="hover:text-red-500">Contáctenos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Buscador -->
+  <div class="flex justify-center mt-6 mb-6 px-4">
+    <input type="text" id="buscador" placeholder="Buscar modelo o categoría..."
+           class="border border-gray-300 rounded-l-md px-4 py-2 w-64 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+    <button id="btn-buscar"
+            class="bg-yellow-400 hover:bg-yellow-500 text-white px-4 py-2 rounded-r-md font-semibold">
+      Buscar
+    </button>
+  </div>
+
+  <!-- Sección de modelos -->
+  <section class="modelos-page px-4 md:px-16">
+
+    <h2 class="text-3xl font-bold mb-4">Catálogo de Modelos Honda</h2>
+
+    <!-- Motos Deportivas -->
+    <h3 class="text-2xl font-semibold mt-8 mb-4">Motos Deportivas</h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="modelo bg-white border rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+        <img src="img/cbr500.png" alt="Honda CBR 500R" class="w-full h-56 object-contain transform transition-transform duration-300 hover:scale-105">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Honda CBR 500R</h3>
+          <p class="text-gray-700 mt-2">Potencia y estilo para los que buscan adrenalina.</p>
+          <p class="text-yellow-500 font-bold mt-2">$8,500</p>
+        </div>
+      </div>
+      <div class="modelo bg-white border rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+        <img src="img/cbr650.jpg" alt="Honda CBR 650R" class="w-full h-56 object-contain transform transition-transform duration-300 hover:scale-105">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Honda CBR 650R</h3>
+          <p class="text-gray-700 mt-2">Equilibrio perfecto entre rendimiento y diseño.</p>
+          <p class="text-yellow-500 font-bold mt-2">$10,200</p>
+        </div>
+      </div>
+      <div class="modelo bg-white border rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+        <img src="img/HondaCBR1000RRR.jpg" alt="Honda CBR 1000RR-R" class="w-full h-56 object-contain transform transition-transform duration-300 hover:scale-105">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Honda CBR 1000RR-R</h3>
+          <p class="text-gray-700 mt-2">Superbike de alto rendimiento para velocidad extrema.</p>
+          <p class="text-yellow-500 font-bold mt-2">$22,500</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Motos Urbanas -->
+    <h3 class="text-2xl font-semibold mt-8 mb-4">Motos Urbanas</h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="modelo bg-white border rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+        <img src="img/CB125F.jpg" alt="Honda CB 125F" class="w-full h-56 object-contain transform transition-transform duration-300 hover:scale-105">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Honda CB 125F</h3>
+          <p class="text-gray-700 mt-2">Ligera y económica, ideal para el día a día.</p>
+          <p class="text-yellow-500 font-bold mt-2">$2,500</p>
+        </div>
+      </div>
+      <div class="modelo bg-white border rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+        <img src="img/PCX160ABS.png" alt="Honda PCX 160" class="w-full h-56 object-contain transform transition-transform duration-300 hover:scale-105">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Honda PCX 160</h3>
+          <p class="text-gray-700 mt-2">Comodidad y eficiencia para moverte en la ciudad.</p>
+          <p class="text-yellow-500 font-bold mt-2">$3,800</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Motos Utilitarias -->
+    <h3 class="text-2xl font-semibold mt-8 mb-4">Motos Utilitarias</h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+      <div class="modelo bg-white border rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+        <img src="img/CG110.png" alt="Honda CG 110" class="w-full h-56 object-contain transform transition-transform duration-300 hover:scale-105">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Honda CG 100</h3>
+          <p class="text-gray-700 mt-2">Durabilidad y eficiencia de combustible probadas, ideal para el trabajo.</p>
+          <p class="text-yellow-500 font-bold mt-2">$1,500</p>
+        </div>
+      </div>
+      <div class="modelo bg-white border rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+        <img src="img/CB100.jpg" alt="Honda CB 100" class="w-full h-56 object-contain transform transition-transform duration-300 hover:scale-105">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Honda CB 100</h3>
+          <p class="text-gray-700 mt-2">Ideal para tu trabajo, de bajo costo en mantenimiento y ahorro de gasolina.</p>
+          <p class="text-yellow-500 font-bold mt-2">$1,580</p>
+        </div>
+      </div>
+      <div class="modelo bg-white border rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+        <img src="img/CB1START.jpg" alt="Honda CB1 Start" class="w-full h-56 object-contain transform transition-transform duration-300 hover:scale-105">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Honda CB1 Start</h3>
+          <p class="text-gray-700 mt-2">Excelente combinación de ser práctico y económico con un diseño clásico y la calidad Honda.</p>
+          <p class="text-yellow-500 font-bold mt-2">$2,229</p>
+        </div>
+      </div>
+      <div class="modelo bg-white border rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+        <img src="img/XBLADE.jpg" alt="Honda XBLADE 160" class="w-full h-56 object-contain transform transition-transform duration-300 hover:scale-105">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Honda XBLADE 160</h3>
+          <p class="text-gray-700 mt-2">Una moto que une potencia y estilo deportivo.</p>
+          <p class="text-yellow-500 font-bold mt-2">$2,229</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Motos Adventure / Touring -->
+    <h3 class="text-2xl font-semibold mt-8 mb-4">Motos Adventure / Touring</h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="modelo bg-white border rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+        <img src="img/africat.png" alt="Honda Africa Twin" class="w-full h-56 object-contain transform transition-transform duration-300 hover:scale-105">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Honda Africa Twin</h3>
+          <p class="text-gray-700 mt-2">Lista para recorrer cualquier terreno sin límites.</p>
+          <p class="text-yellow-500 font-bold mt-2">$14,500</p>
+        </div>
+      </div>
+      <div class="modelo bg-white border rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+        <img src="img/HondaXR190L.jpg" alt="Honda XR 190L" class="w-full h-56 object-contain transform transition-transform duration-300 hover:scale-105">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Honda XR 190L</h3>
+          <p class="text-gray-700 mt-2">Aventura y versatilidad en cada trayecto.</p>
+          <p class="text-yellow-500 font-bold mt-2">$3,900</p>
+        </div>
+      </div>
+      <div class="modelo bg-white border rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+        <img src="img/HondaNC750X.jpg" alt="Honda NC 750X" class="w-full h-56 object-contain transform transition-transform duration-300 hover:scale-105">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Honda NC 750X</h3>
+          <p class="text-gray-700 mt-2">Versátil y eficiente, perfecta para ciudad y viajes.</p>
+          <p class="text-yellow-500 font-bold mt-2">$9,800</p>
+        </div>
+      </div>
+    </div>
+    
+  </section>
+
+  <!-- Pie de página -->
+  <footer class="bg-gray-800 text-white text-center p-6 mt-12">
+    <p>&copy; 2025 Mi Tienda Online. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
